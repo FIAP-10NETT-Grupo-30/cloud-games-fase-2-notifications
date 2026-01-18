@@ -329,6 +329,7 @@ kubectl apply -f k8s/fcg-apps-namespace.yaml
 kubectl apply -f k8s/externalnames-service.yaml
 kubectl apply -f k8s/notifications-secret.yaml
 kubectl apply -f k8s/notifications-configmap.yaml
+kubectl apply -f k8s/notifications-service.yaml
 kubectl apply -f k8s/notifications-deployment.yaml
 
 # Verificar o status
@@ -360,6 +361,7 @@ Após o deploy, o microsserviço fica acessível via **NodePort** na porta **300
 │   ├── externalnames-service.yaml      # ExternalNames para RabbitMQ e Loki
 │   ├── notifications-secret.yaml       # Secrets (não comitado - use o template)
 │   ├── notifications-configmap.yaml    # ConfigMaps com configurações não sensíveis
+│   ├── notifications-service.yaml      # Service do Kubernetes (NodePort)
 │   ├── notifications-deployment.yaml   # Deployment do Kubernetes
 │   └── README.md                       # Documentação detalhada do Kubernetes
 │
